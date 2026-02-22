@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Cart | House of JB</title>
+  <link rel="stylesheet" href="cart.css" />
+</head>
+
+<body>
+
+<!-- HEADER (same style as other pages) -->
+<header class="top-header">
+  <div class="logo">House of JB</div>
+  <div class="header-icons">
+    <img src="assets/images/icons/menu.png" alt="Menu" class="header-icon">
+    <img src="assets/images/icons/profile.png" alt="Profile" class="header-icon">
+    <img src="assets/images/icons/cart.png" alt="Cart" class="header-icon">
+  </div>
+</header>
+
+<!-- CART PAGE -->
+<section class="cart-page">
+
+  <!-- EMPTY CART STATE -->
+  <div class="empty-cart" id="emptyCart">
+    <!-- You will add image here -->
+    <img 
+      src="assets/images/empty-cart.png" 
+      alt="Empty cart"
+      class="empty-cart-img"
+    />
+
+    <h2>Aww… your cart feels lonely 🐾</h2>
+    <p>
+      Looks like you haven’t added anything yet.<br>
+      Let’s find something you’ll love ✨
+    </p>
+
+    <a href="explore.html">
+      <button class="explore-cart-btn">Explore Products</button>
+    </a>
+  </div>
+
+  <!-- CART ITEMS (hidden for now) -->
+  <div class="cart-container" id="cartItems">
+    <!-- Future cart items will come here -->
+  </div>
+
+</section>
+
+<!-- JS -->
+<script>
+  const cartItems = document.getElementById('cartItems');
+  const emptyCart = document.getElementById('emptyCart');
+
+  function checkCart() {
+    if (cartItems.children.length === 0) {
+      emptyCart.style.display = "block";
+    } else {
+      emptyCart.style.display = "none";
+    }
+  }
+
+  checkCart();
+</script>
+
+</body>
+</html>

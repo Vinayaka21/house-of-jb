@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>House of JB</title>
+
+  <!-- FONTS -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Bubblegum+Sans&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="top-header">
+  <div class="logo">House of JB</div>
+  <div class="header-icons">
+    <img src="assets/images/icons/menu.png" class="header-icon">
+    <img src="assets/images/icons/profile.png" class="header-icon">
+    <img src="assets/images/icons/cart.png" class="header-icon">
+  </div>
+</header>
+
+<section class="hero">
+  <div class="awning"></div>
+
+  <div class="hero-content">
+    <div class="welcome-board">
+      <span class="welcome-text">Welcome to</span>
+      <span class="brand-name">House of JB</span>
+    </div>
+
+    <a href="explore.html">
+      <button class="explore-btn">Explore</button>
+    </a>
+  </div>
+
+  <svg class="wave-divider" viewBox="0 0 1440 120" preserveAspectRatio="none">
+    <path d="M0,40 C240,100 480,0 720,30 960,60 1200,20 1440,30 L1440,120 L0,120 Z"></path>
+  </svg>
+</section>
+
+<section class="bestseller-section">
+  <div class="bestseller-content">
+
+    <div class="bestseller-text">
+      <h2>Our Most Loved Pieces<br>Are Back ✨</h2>
+      <p>
+        Handpicked favourites that keep selling out.  
+        Cute, useful, and impossible to ignore.
+      </p>
+      <button class="shop-btn">Shop Bestsellers</button>
+    </div>
+
+    <div class="bestseller-image">
+      <!-- ADD IMAGE HERE -->
+      <img src="assets/images/shelf/shelf.png" alt="Shelf">
+    </div>
+
+  </div>
+  
+</section>
+ 
+<!-- Section 3 : Counter Section -->
+<section class="counter-section">
+
+  <div class="counter-heading">
+    <h2>Explore Our Categories</h2>
+    <p>Handcrafted pieces designed to elevate your everyday style</p>
+  </div>
+
+  <div class="counter-wrapper">
+    <div class="counter-shelf">
+
+  <!-- LEFT ARROW -->
+  <button class="scroll-btn left">&#10094;</button>
+
+  <!-- ADDED: VIEWPORT (THIS HIDES EXTRA PRODUCTS) -->
+  <div class="products-viewport">
+    
+    <!-- PRODUCTS TRACK (UNCHANGED CONTENT) -->
+    <div class="products-track">
+      <div class="product-card"><img src="assets/images/categories/kids.png" alt="toys"></div>
+      <div class="product-card"><img src="assets/images/categories/pen.png" alt="stationary"></div>
+      <div class="product-card"><img src="assets/images/categories/skin.png" alt="Skincare"></div>
+      <div class="product-card"><img src="assets/images/categories/gift.png" alt="Gift"></div>
+      <div class="product-card">Category 5</div>
+    </div>
+
+  </div>
+  <!-- END VIEWPORT -->
+
+  <!-- RIGHT ARROW -->
+  <button class="scroll-btn right">&#10095;</button>
+
+</div>
+   
+  </div>
+
+</section>
+<!-- =========================
+     CONTACT SECTION
+========================= -->
+<section class="contact-section">
+  <div class="contact-box">
+    <h2>Let’s stay in touch</h2>
+
+    <label>What should we call you?</label>
+    <input type="text" placeholder="Write name">
+
+    <label>Where can we reply?</label>
+    <input type="email" placeholder="Your email">
+
+    <label>Tell us what’s on your mind</label>
+    <textarea placeholder="Hello..."></textarea>
+
+    <p class="contact-note">
+      Every message is read with care 💌  
+      We promise we won’t bother you through your email.
+    </p>
+
+    <button>Send message</button>
+  </div>
+</section>
+
+<!-- =========================
+     FOOTER
+========================= -->
+<footer>
+  <p>© 2026 House of JB</p>
+  <div class="footer-icons">
+    <img src="assets/images/icons/instagram.png" alt="Instagram">
+    <img src="assets/images/icons/facebook.png" alt="Facebook">
+    <img src="assets/images/icons/pinterest.png" alt="Pinterest">
+  </div>
+</footer>
+
+<script>
+  
+  const left = document.querySelector('.scroll-btn.left');
+  const right = document.querySelector('.scroll-btn.right');
+const track = document.querySelector('.products-viewport');
+  right.addEventListener('click', () => {
+    track.scrollBy({ left: 200, behavior: 'smooth' });
+  });
+
+  left.addEventListener('click', () => {
+    track.scrollBy({ left: -200, behavior: 'smooth' });
+  });
+</script>
+
+</body>
+</html>
